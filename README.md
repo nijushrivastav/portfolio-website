@@ -2,7 +2,7 @@
 
 My personal portfolio website. I'm a B.Tech Computer Science student looking for Python developer, software engineer and AI/ML roles.
 
-**Live site:** https://nijushrivastav.github.io
+**Live site:** https://portfolio-website-eta-one-75.vercel.app/
 
 ## Featured Projects
 
